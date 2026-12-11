@@ -96,6 +96,8 @@
 
 `MongoDB` `Express.js` `React.js` `Node.js` `Google Gemini API` `REST APIs`
 
+[![Repo](https://img.shields.io/badge/View%20Repository-38BDF8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atharva-512/ai-interview-prep-resume-analyzer)
+
 </td>
 </tr>
 </table>
