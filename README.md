@@ -20,7 +20,6 @@
 
 <img src="./galaxy.svg" width="100%" alt="Skill galaxy: analytics, data engineering and GenAI"/>
 
-<img src="./pipeline.svg" width="100%" alt="Pipeline from raw data to GenAI insights"/>
 
 <img src="./sec-projects.svg" width="100%" alt="Featured Projects"/>
 
