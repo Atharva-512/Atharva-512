@@ -206,7 +206,7 @@ Open to conversations on data analytics, data engineering, and applied GenAI.
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/Atharva-512/Atharva-512/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Atharva-512/Atharva-512/output/github-contribution-grid-snake-dark.svg?v=2" width="100%"/>
 
 <br/>
 
