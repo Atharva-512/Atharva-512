@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Atharva R. Korwar - Analytics Engineer, Data Analyst, Data Engineer"/>
+<img src="./header.svg" width="100%" alt="Atharva R. Korwar - Analytics Engineer, Data Analyst, Data Engineer"/>
 
 
 <br/>
@@ -16,11 +16,11 @@
 
 <br/>
 
-<img src="./assets/pipeline.svg" width="100%" alt="Pipeline from raw data to GenAI insights"/>
+<img src="./pipeline.svg" width="100%" alt="Pipeline from raw data to GenAI insights"/>
 
-<img src="./assets/terminal.svg" width="100%" alt="Terminal introduction"/>
+<img src="./terminal.svg" width="100%" alt="Terminal introduction"/>
 
-<img src="./assets/orbit.svg" width="100%" alt="Skills orbiting a data core: SQL, Python, Azure, Power BI, RAG, agents"/>
+<img src="./orbit.svg" width="100%" alt="Skills orbiting a data core: SQL, Python, Azure, Power BI, RAG, agents"/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=3&section=header" width="100%"/>
 
